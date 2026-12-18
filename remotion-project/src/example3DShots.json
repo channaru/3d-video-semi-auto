@@ -1,0 +1,11 @@
+[
+  { "name": "s1", "frames": 120, "still": 60, "note": "0.00 NO1 居間" },
+  { "name": "s2", "frames": 59, "still": 45, "note": "3.99 NO2 パン屋・採用" },
+  { "name": "s3a", "frames": 119, "still": 100, "note": "5.96 NO3 2人に1人" },
+  { "name": "s3b", "frames": 93, "still": 60, "note": "9.94 NO3 遅すぎることはない" },
+  { "name": "s4", "frames": 100, "still": 50, "note": "13.05 NO4 パン屋で働く" },
+  { "name": "s5", "frames": 109, "still": 60, "note": "16.37 NO5 パン屋の寄り" },
+  { "name": "s6", "frames": 112, "still": 60, "note": "19.99 NO6 スーパーのレジ" },
+  { "name": "s7", "frames": 112, "still": 60, "note": "23.71 NO7 レジの寄り" },
+  { "name": "s8", "frames": 226, "still": 110, "note": "27.45 NO8 CTA" }
+]

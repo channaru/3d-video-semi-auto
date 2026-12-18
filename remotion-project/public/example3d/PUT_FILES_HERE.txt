@@ -1,0 +1,3 @@
+shots/<カット名>.mp4 … render3d.py が作る
+LINESeedJP-ExtraBold.ttf・LINESeedJP-Bold.ttf … Google Fonts の LINE Seed JP(無くても標準の書体で動く)
+narration.wav・bgm.mp3・sfx/*.mp3・icon.png … 自分で用意する

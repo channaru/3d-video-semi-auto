@@ -1,0 +1,6 @@
+{
+  "title": "お手本「もしも60歳から仕事を始めたら」",
+  "output": "output/example",
+  "public": "example3d",
+  "shots_json": "remotion-project/src/example3DShots.json"
+}

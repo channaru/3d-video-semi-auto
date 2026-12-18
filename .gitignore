@@ -1,0 +1,10 @@
+# 書き出したもの・入れ直せるもの
+output/
+node_modules/
+remotion-project/public/*/shots/
+remotion-project/public/*/*.wav
+remotion-project/public/*/*.mp3
+remotion-project/public/*/sfx/
+tools/blender/
+__pycache__/
+*.pyc
